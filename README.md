@@ -1,3 +1,12 @@
+## 🚀 Live Application
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://earthquake-damage-prediction-vijay.streamlit.app/)
+
+Explore the interactive Earthquake Damage Prediction
+application powered by Ordinal Gradient Boosting.
+
+[Launch Prediction Website](https://earthquake-damage-prediction-vijay.streamlit.app/)
+
 # Earthquake Damage Prediction Using Machine Learning
 
 ## Project Overview
