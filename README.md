@@ -83,3 +83,36 @@ Aspiring Data Scientist | Machine Learning | Data Analytics
 Data Science course completed at DataMites.
 
 [LinkedIn](https://www.linkedin.com/in/vijayaraja-s-571221130) | [GitHub](https://github.com/Vijayaraja17)
+
+
+## Streamlit Web Application
+
+An interactive machine learning application for predicting
+building damage severity using Ordinal Gradient Boosting.
+
+### Application Features
+
+- Interactive building characteristics input
+- Damage severity classification
+- Prediction probability visualization
+- Batch CSV prediction
+- Model performance dashboard
+- Downloadable prediction results
+
+### Run the Application Locally
+
+```bash
+pip install -r requirements.txt
+python train_model.py
+streamlit run app.py
+```
+
+### Deployment Status
+
+Streamlit Community Cloud deployment pending.
+
+### Disclaimer
+
+This application is intended for educational and
+demonstration purposes only.
+
