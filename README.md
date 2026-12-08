@@ -1,8 +1,85 @@
-# earthquake-damage-prediction
-This capstone estimates building damage grades from construction and location features for 260,601 buildings surveyed after Nepal’s 2015 Gorkha earthquake. It compares a majority-class baseline, logistic regression, multiclass gradient boosting, and ordinal gradient boosting.
+# Earthquake Damage Prediction Using Machine Learning
 
-Ordinal gradient boosting scored 75.05% micro-F1 on a random holdout. On seven unseen regions, it scored 41.43% micro-F1 and identified 9.86% of the most severely damaged buildings. This is a capstone demo, not a tool for field decisions or earthquake forecasting.
+## Project Overview
 
-1. Download `train_values.csv` and `train_labels.csv` from [DrivenData](https://www.drivendata.org/competitions/57/nepal-earthquake/) and put them beside the notebook.
-2. Install pandas, NumPy, Matplotlib, and scikit-learn. The report used Python 3.13, pandas 2.2.3, and scikit-learn 1.8.0.
-3. Open the notebook in Jupyter and run all cells.
+This Data Science capstone project aims to predict building damage severity using machine learning techniques based on structural and geographical characteristics of buildings affected by the 2015 Gorkha earthquake in Nepal.
+
+## Business Objective
+
+- Predict building damage severity.
+- Identify factors associated with structural damage.
+- Compare multiple machine learning models.
+- Evaluate model generalization across geographical regions.
+
+## Dataset
+
+- Source: DrivenData – Richter's Predictor
+- Total records: 260,601 buildings
+- Target variable: damage_grade
+- Damage Grade 1: Low damage
+- Damage Grade 2: Medium damage
+- Damage Grade 3: Severe damage
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+## Project Methodology
+
+1. Data understanding
+2. Data preprocessing
+3. Exploratory data analysis
+4. Feature engineering
+5. Model development
+6. Model evaluation and comparison
+7. Geographic validation
+8. Conclusion and recommendations
+
+## Machine Learning Models
+
+- Majority-class baseline
+- Logistic Regression
+- Multiclass Gradient Boosting
+- Ordinal Gradient Boosting
+
+## Model Performance
+
+| Evaluation | Result |
+|---|---:|
+| Selected model | Ordinal Gradient Boosting |
+| Random holdout micro-F1 | 75.05% |
+| Unseen regions micro-F1 | 41.43% |
+| Severe damage recall in unseen regions | 9.86% |
+
+## Conclusion
+
+Ordinal Gradient Boosting demonstrated promising performance on the random holdout dataset. However, performance declined significantly in unseen geographical regions.
+
+Further validation and model improvement are required before real-world deployment. This project is an educational demonstration of building damage classification, not earthquake forecasting.
+
+## How to Run
+
+1. Clone or download this repository.
+2. Install the required Python libraries.
+3. Place the training datasets alongside the notebook.
+4. Open the Jupyter Notebook.
+5. Execute all cells.
+
+## Dataset Source
+
+[DrivenData – Richter's Predictor](https://www.drivendata.org/competitions/57/nepal-earthquake/)
+
+## Author
+
+**Vijayaraja S**
+
+Aspiring Data Scientist | Machine Learning | Data Analytics
+
+Data Science course completed at DataMites.
+
+[LinkedIn](https://www.linkedin.com/in/vijayaraja-s-571221130) | [GitHub](https://github.com/Vijayaraja17)
